@@ -1,11 +1,11 @@
 {
-  "checked": "2026-11-29",
-  "checked_at": "2026-11-29T07:30+10:00",
+  "checked": "2026-11-30",
+  "checked_at": "2026-11-30T07:30+10:00",
   "currency": "AUD",
   "per_person": true,
   "best_combined": {
     "any": {
-      "total_per_person": 1112,
+      "total_per_person": 1111,
       "made_up_of": "BNE-TYO one-way + KIX-BNE one-way"
     },
     "direct": {
@@ -285,7 +285,7 @@
       "return_date": null,
       "fare_type": "One-way",
       "cheapest": {
-        "price": 479,
+        "price": 478,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -299,7 +299,7 @@
         "duration_min": 535
       },
       "cheapest_direct": {
-        "price": 479,
+        "price": 478,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -314,7 +314,7 @@
       },
       "top_options": [
         {
-          "price": 479,
+          "price": 478,
           "airlines": "Jetstar",
           "stops": 0,
           "layovers": [],
@@ -345,7 +345,7 @@
           "duration_min": 1370
         },
         {
-          "price": 514,
+          "price": 513,
           "airlines": "Vietjet",
           "stops": 1,
           "layovers": [
@@ -362,39 +362,42 @@
           "duration_min": 1110
         },
         {
-          "price": 912,
-          "airlines": "Qantas",
-          "stops": 0,
-          "layovers": [],
-          "flight_numbers": [
-            "QF 62"
-          ],
-          "depart": "2027-05-17 21:45",
-          "depart_airport": "NRT",
-          "arrive": "2027-05-18 07:45",
-          "arrive_airport": "BNE",
-          "duration_min": 540
-        },
-        {
-          "price": 961,
-          "airlines": "Qantas",
+          "price": 753,
+          "airlines": "Singapore Airlines",
           "stops": 1,
           "layovers": [
-            "SYD"
+            "SIN"
           ],
           "flight_numbers": [
-            "QF 26",
-            "QF 1288"
+            "SQ 633",
+            "SQ 255"
           ],
-          "depart": "2027-05-17 06:55",
+          "depart": "2027-05-17 17:05",
           "depart_airport": "HND",
-          "arrive": "2027-05-17 22:05",
+          "arrive": "2027-05-18 10:20",
           "arrive_airport": "BNE",
-          "duration_min": 850
+          "duration_min": 975
+        },
+        {
+          "price": 753,
+          "airlines": "Singapore Airlines",
+          "stops": 1,
+          "layovers": [
+            "SIN"
+          ],
+          "flight_numbers": [
+            "SQ 635",
+            "SQ 265"
+          ],
+          "depart": "2027-05-17 22:55",
+          "depart_airport": "HND",
+          "arrive": "2027-05-18 16:55",
+          "arrive_airport": "BNE",
+          "duration_min": 1020
         }
       ],
       "price_insights": {
-        "lowest_price": 479,
+        "lowest_price": 478,
         "price_level": "typical",
         "typical_price_range": [
           395,
@@ -412,7 +415,7 @@
       "return_date": null,
       "fare_type": "One-way",
       "cheapest": {
-        "price": 433,
+        "price": 432,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -426,7 +429,7 @@
         "duration_min": 525
       },
       "cheapest_direct": {
-        "price": 433,
+        "price": 432,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -441,7 +444,7 @@
       },
       "top_options": [
         {
-          "price": 433,
+          "price": 432,
           "airlines": "Jetstar",
           "stops": 0,
           "layovers": [],
@@ -472,7 +475,7 @@
           "duration_min": 1330
         },
         {
-          "price": 703,
+          "price": 702,
           "airlines": "China Southern",
           "stops": 1,
           "layovers": [
@@ -504,27 +507,10 @@
           "arrive": "2027-05-18 10:35",
           "arrive_airport": "BNE",
           "duration_min": 870
-        },
-        {
-          "price": 1278,
-          "airlines": "Korean Air",
-          "stops": 1,
-          "layovers": [
-            "ICN"
-          ],
-          "flight_numbers": [
-            "KE 722",
-            "KE 407"
-          ],
-          "depart": "2027-05-17 09:05",
-          "depart_airport": "KIX",
-          "arrive": "2027-05-18 06:45",
-          "arrive_airport": "BNE",
-          "duration_min": 1240
         }
       ],
       "price_insights": {
-        "lowest_price": 433,
+        "lowest_price": 432,
         "price_level": "typical",
         "typical_price_range": [
           415,
