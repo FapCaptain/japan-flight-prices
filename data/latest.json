@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-01",
-  "checked_at": "2026-12-01T07:30+10:00",
+  "checked": "2026-12-02",
+  "checked_at": "2026-12-02T07:30+10:00",
   "currency": "AUD",
   "per_person": true,
   "best_combined": {
     "any": {
-      "total_per_person": 1113,
+      "total_per_person": 1109,
       "made_up_of": "BNE-TYO one-way + KIX-BNE one-way"
     },
     "direct": {
@@ -88,7 +88,7 @@
           "duration_min": 2220
         },
         {
-          "price": 748,
+          "price": 750,
           "airlines": "China Airlines",
           "stops": 1,
           "layovers": [
@@ -198,7 +198,7 @@
           "duration_min": 545
         },
         {
-          "price": 748,
+          "price": 750,
           "airlines": "China Airlines",
           "stops": 1,
           "layovers": [
@@ -285,7 +285,7 @@
       "return_date": null,
       "fare_type": "One-way",
       "cheapest": {
-        "price": 468,
+        "price": 464,
         "airlines": "Jetstar",
         "stops": 1,
         "layovers": [
@@ -302,7 +302,7 @@
         "duration_min": 855
       },
       "cheapest_direct": {
-        "price": 480,
+        "price": 476,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -317,7 +317,7 @@
       },
       "top_options": [
         {
-          "price": 468,
+          "price": 464,
           "airlines": "Jetstar",
           "stops": 1,
           "layovers": [
@@ -334,7 +334,7 @@
           "duration_min": 855
         },
         {
-          "price": 480,
+          "price": 476,
           "airlines": "Jetstar",
           "stops": 0,
           "layovers": [],
@@ -348,7 +348,7 @@
           "duration_min": 535
         },
         {
-          "price": 491,
+          "price": 486,
           "airlines": "Jetstar",
           "stops": 1,
           "layovers": [
@@ -365,7 +365,7 @@
           "duration_min": 1370
         },
         {
-          "price": 537,
+          "price": 532,
           "airlines": "Vietjet",
           "stops": 1,
           "layovers": [
@@ -382,29 +382,29 @@
           "duration_min": 1110
         },
         {
-          "price": 754,
+          "price": 757,
           "airlines": "Singapore Airlines",
           "stops": 1,
           "layovers": [
             "SIN"
           ],
           "flight_numbers": [
-            "SQ 635",
-            "SQ 265"
+            "SQ 633",
+            "SQ 255"
           ],
-          "depart": "2027-05-17 22:55",
+          "depart": "2027-05-17 17:05",
           "depart_airport": "HND",
-          "arrive": "2027-05-18 16:55",
+          "arrive": "2027-05-18 10:20",
           "arrive_airport": "BNE",
-          "duration_min": 1020
+          "duration_min": 975
         }
       ],
       "price_insights": {
-        "lowest_price": 468,
+        "lowest_price": 464,
         "price_level": "typical",
         "typical_price_range": [
           395,
-          700
+          690
         ]
       },
       "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=au&curr=AUD&tfs=CBwQAhonEgoyMDI3LTA1LTE3agcIARIDTlJUagcIARIDSE5EcgcIARIDQk5FQAFIAXABmAEC&tfu=EgIIAQ",
@@ -418,7 +418,7 @@
       "return_date": null,
       "fare_type": "One-way",
       "cheapest": {
-        "price": 434,
+        "price": 430,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -432,7 +432,7 @@
         "duration_min": 525
       },
       "cheapest_direct": {
-        "price": 434,
+        "price": 430,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -447,7 +447,7 @@
       },
       "top_options": [
         {
-          "price": 434,
+          "price": 430,
           "airlines": "Jetstar",
           "stops": 0,
           "layovers": [],
@@ -461,7 +461,7 @@
           "duration_min": 525
         },
         {
-          "price": 530,
+          "price": 525,
           "airlines": "Jetstar",
           "stops": 2,
           "layovers": [
@@ -480,7 +480,7 @@
           "duration_min": 1605
         },
         {
-          "price": 542,
+          "price": 537,
           "airlines": "Jetstar",
           "stops": 1,
           "layovers": [
@@ -497,7 +497,7 @@
           "duration_min": 1330
         },
         {
-          "price": 708,
+          "price": 701,
           "airlines": "China Southern",
           "stops": 1,
           "layovers": [
@@ -514,29 +514,29 @@
           "duration_min": 945
         },
         {
-          "price": 1082,
-          "airlines": "China Airlines",
+          "price": 731,
+          "airlines": "Singapore Airlines",
           "stops": 1,
           "layovers": [
-            "TPE"
+            "SIN"
           ],
           "flight_numbers": [
-            "CI 173",
-            "CI 53"
+            "SQ 619",
+            "SQ 235"
           ],
-          "depart": "2027-05-17 19:05",
+          "depart": "2027-05-17 10:50",
           "depart_airport": "KIX",
-          "arrive": "2027-05-18 10:35",
+          "arrive": "2027-05-18 07:00",
           "arrive_airport": "BNE",
-          "duration_min": 870
+          "duration_min": 1150
         }
       ],
       "price_insights": {
-        "lowest_price": 434,
+        "lowest_price": 430,
         "price_level": "typical",
         "typical_price_range": [
-          420,
-          740
+          415,
+          730
         ]
       },
       "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=au&curr=AUD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDS0lYcgcIARIDQk5FQAFIAXABmAEC&tfu=EgIIAQ",
@@ -550,7 +550,7 @@
       "return_date": "2027-05-17",
       "fare_type": "Return",
       "cheapest": {
-        "price": 1118,
+        "price": 1143,
         "airlines": "China Southern",
         "stops": 1,
         "layovers": [
@@ -582,7 +582,7 @@
       },
       "top_options": [
         {
-          "price": 1118,
+          "price": 1143,
           "airlines": "China Southern",
           "stops": 1,
           "layovers": [
@@ -616,7 +616,7 @@
           "duration_min": 1345
         },
         {
-          "price": 1238,
+          "price": 1243,
           "airlines": "China Airlines",
           "stops": 1,
           "layovers": [
@@ -647,7 +647,7 @@
           "duration_min": 550
         },
         {
-          "price": 1490,
+          "price": 1491,
           "airlines": "Philippine Airlines",
           "stops": 1,
           "layovers": [
@@ -665,7 +665,7 @@
         }
       ],
       "price_insights": {
-        "lowest_price": 1118,
+        "lowest_price": 1143,
         "price_level": "typical",
         "typical_price_range": [
           840,
@@ -726,7 +726,7 @@
           "duration_min": 545
         },
         {
-          "price": 1243,
+          "price": 1247,
           "airlines": "China Airlines",
           "stops": 1,
           "layovers": [
