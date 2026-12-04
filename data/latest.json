@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-04",
-  "checked_at": "2026-12-04T07:30+10:00",
+  "checked": "2026-12-05",
+  "checked_at": "2026-12-05T07:30+10:00",
   "currency": "AUD",
   "per_person": true,
   "best_combined": {
@@ -88,26 +88,24 @@
           "duration_min": 2380
         },
         {
-          "price": 690,
-          "airlines": "China Southern",
-          "stops": 2,
+          "price": 695,
+          "airlines": "Vietjet",
+          "stops": 1,
           "layovers": [
-            "CAN",
-            "PVG"
+            "SGN"
           ],
           "flight_numbers": [
-            "CZ 382",
-            "CZ 3586",
-            "CZ 8309"
+            "VJ 84",
+            "VJ 822"
           ],
-          "depart": "2027-05-07 10:20",
+          "depart": "2027-05-07 23:30",
           "depart_airport": "BNE",
-          "arrive": "2027-05-08 13:20",
+          "arrive": "2027-05-09 07:55",
           "arrive_airport": "NRT",
-          "duration_min": 1680
+          "duration_min": 2005
         },
         {
-          "price": 739,
+          "price": 740,
           "airlines": "Air Niugini",
           "stops": 1,
           "layovers": [
@@ -290,24 +288,21 @@
       "return_date": null,
       "fare_type": "One-way",
       "cheapest": {
-        "price": 463,
+        "price": 479,
         "airlines": "Jetstar",
-        "stops": 1,
-        "layovers": [
-          "CNS"
-        ],
+        "stops": 0,
+        "layovers": [],
         "flight_numbers": [
-          "JQ 26",
-          "JQ 931"
+          "JQ 10"
         ],
-        "depart": "2027-05-17 20:05",
+        "depart": "2027-05-17 20:50",
         "depart_airport": "NRT",
-        "arrive": "2027-05-18 11:20",
+        "arrive": "2027-05-18 06:45",
         "arrive_airport": "BNE",
-        "duration_min": 855
+        "duration_min": 535
       },
       "cheapest_direct": {
-        "price": 476,
+        "price": 479,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -322,24 +317,7 @@
       },
       "top_options": [
         {
-          "price": 463,
-          "airlines": "Jetstar",
-          "stops": 1,
-          "layovers": [
-            "CNS"
-          ],
-          "flight_numbers": [
-            "JQ 26",
-            "JQ 931"
-          ],
-          "depart": "2027-05-17 20:05",
-          "depart_airport": "NRT",
-          "arrive": "2027-05-18 11:20",
-          "arrive_airport": "BNE",
-          "duration_min": 855
-        },
-        {
-          "price": 476,
+          "price": 479,
           "airlines": "Jetstar",
           "stops": 0,
           "layovers": [],
@@ -353,7 +331,7 @@
           "duration_min": 535
         },
         {
-          "price": 486,
+          "price": 490,
           "airlines": "Jetstar",
           "stops": 1,
           "layovers": [
@@ -370,46 +348,60 @@
           "duration_min": 1370
         },
         {
-          "price": 533,
-          "airlines": "China Southern",
+          "price": 517,
+          "airlines": "Vietjet",
           "stops": 1,
           "layovers": [
-            "CAN"
+            "SGN"
           ],
           "flight_numbers": [
-            "CZ 386",
-            "CZ 381"
+            "VJ 821",
+            "VJ 83"
           ],
-          "depart": "2027-05-17 15:40",
+          "depart": "2027-05-17 02:00",
           "depart_airport": "HND",
-          "arrive": "2027-05-18 08:25",
+          "arrive": "2027-05-17 21:30",
           "arrive_airport": "BNE",
-          "duration_min": 945
+          "duration_min": 1110
         },
         {
-          "price": 533,
-          "airlines": "China Southern",
+          "price": 916,
+          "airlines": "Qantas",
+          "stops": 0,
+          "layovers": [],
+          "flight_numbers": [
+            "QF 62"
+          ],
+          "depart": "2027-05-17 21:45",
+          "depart_airport": "NRT",
+          "arrive": "2027-05-18 07:45",
+          "arrive_airport": "BNE",
+          "duration_min": 540
+        },
+        {
+          "price": 966,
+          "airlines": "Qantas",
           "stops": 1,
           "layovers": [
-            "CAN"
+            "SYD"
           ],
           "flight_numbers": [
-            "CZ 8102",
-            "CZ 381"
+            "QF 26",
+            "QF 1288"
           ],
-          "depart": "2027-05-17 14:45",
-          "depart_airport": "NRT",
-          "arrive": "2027-05-18 08:25",
+          "depart": "2027-05-17 06:55",
+          "depart_airport": "HND",
+          "arrive": "2027-05-17 22:05",
           "arrive_airport": "BNE",
-          "duration_min": 1000
+          "duration_min": 850
         }
       ],
       "price_insights": {
-        "lowest_price": 463,
+        "lowest_price": 479,
         "price_level": "typical",
         "typical_price_range": [
           395,
-          690
+          700
         ]
       },
       "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=au&curr=AUD&tfs=CBwQAhonEgoyMDI3LTA1LTE3agcIARIDTlJUagcIARIDSE5EcgcIARIDQk5FQAFIAXABmAEC&tfu=EgIIAQ",
@@ -423,7 +415,7 @@
       "return_date": null,
       "fare_type": "One-way",
       "cheapest": {
-        "price": 430,
+        "price": 433,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -437,7 +429,7 @@
         "duration_min": 525
       },
       "cheapest_direct": {
-        "price": 430,
+        "price": 433,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -452,7 +444,7 @@
       },
       "top_options": [
         {
-          "price": 430,
+          "price": 433,
           "airlines": "Jetstar",
           "stops": 0,
           "layovers": [],
@@ -466,26 +458,7 @@
           "duration_min": 525
         },
         {
-          "price": 525,
-          "airlines": "Jetstar",
-          "stops": 2,
-          "layovers": [
-            "NRT",
-            "CNS"
-          ],
-          "flight_numbers": [
-            "GK 230",
-            "JQ 26",
-            "JQ 931"
-          ],
-          "depart": "2027-05-17 07:35",
-          "depart_airport": "KIX",
-          "arrive": "2027-05-18 11:20",
-          "arrive_airport": "BNE",
-          "duration_min": 1605
-        },
-        {
-          "price": 537,
+          "price": 541,
           "airlines": "Jetstar",
           "stops": 1,
           "layovers": [
@@ -502,7 +475,7 @@
           "duration_min": 1330
         },
         {
-          "price": 537,
+          "price": 541,
           "airlines": "China Southern",
           "stops": 1,
           "layovers": [
@@ -519,29 +492,46 @@
           "duration_min": 945
         },
         {
-          "price": 1074,
-          "airlines": "China Airlines",
+          "price": 1033,
+          "airlines": "Cathay Pacific",
           "stops": 1,
           "layovers": [
-            "TPE"
+            "HKG"
           ],
           "flight_numbers": [
-            "CI 173",
-            "CI 53"
+            "CX 569",
+            "CX 165"
           ],
-          "depart": "2027-05-17 19:05",
+          "depart": "2027-05-17 19:25",
           "depart_airport": "KIX",
-          "arrive": "2027-05-18 10:35",
+          "arrive": "2027-05-18 10:50",
           "arrive_airport": "BNE",
-          "duration_min": 870
+          "duration_min": 865
+        },
+        {
+          "price": 1503,
+          "airlines": "Korean Air",
+          "stops": 1,
+          "layovers": [
+            "ICN"
+          ],
+          "flight_numbers": [
+            "KE 724",
+            "KE 407"
+          ],
+          "depart": "2027-05-17 12:35",
+          "depart_airport": "KIX",
+          "arrive": "2027-05-18 06:45",
+          "arrive_airport": "BNE",
+          "duration_min": 1030
         }
       ],
       "price_insights": {
-        "lowest_price": 430,
+        "lowest_price": 433,
         "price_level": "typical",
         "typical_price_range": [
-          415,
-          730
+          420,
+          740
         ]
       },
       "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=au&curr=AUD&tfs=CBwQAhoeEgoyMDI3LTA1LTE3agcIARIDS0lYcgcIARIDQk5FQAFIAXABmAEC&tfu=EgIIAQ",
@@ -572,7 +562,7 @@
         "duration_min": 980
       },
       "cheapest_direct": {
-        "price": 1312,
+        "price": 1373,
         "airlines": "Jetstar",
         "stops": 0,
         "layovers": [],
@@ -621,7 +611,7 @@
           "duration_min": 2380
         },
         {
-          "price": 1117,
+          "price": 1118,
           "airlines": "China Southern",
           "stops": 2,
           "layovers": [
@@ -640,7 +630,7 @@
           "duration_min": 1680
         },
         {
-          "price": 1138,
+          "price": 1199,
           "airlines": "Jetstar",
           "stops": 1,
           "layovers": [
@@ -736,7 +726,7 @@
           "duration_min": 545
         },
         {
-          "price": 1110,
+          "price": 1111,
           "airlines": "China Southern",
           "stops": 1,
           "layovers": [
@@ -753,7 +743,7 @@
           "duration_min": 970
         },
         {
-          "price": 1232,
+          "price": 1233,
           "airlines": "China Airlines",
           "stops": 1,
           "layovers": [
@@ -787,7 +777,7 @@
           "duration_min": 840
         },
         {
-          "price": 1680,
+          "price": 1681,
           "airlines": "Cathay Pacific",
           "stops": 1,
           "layovers": [

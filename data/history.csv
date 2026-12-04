@@ -143,3 +143,9 @@ checked,search,out,back,cheapest,cheapest_airline,cheapest_stops,cheapest_direct
 2026-12-04,KIX-BNE one-way,2027-05-17,,430,Jetstar,0,430,Jetstar,typical,415,730
 2026-12-04,BNE-TYO return,2027-05-07,2027-05-17,1106,China Southern,1,1312,Jetstar,typical,840,1300
 2026-12-04,BNE-KIX return,2027-05-07,2027-05-17,1052,Jetstar,0,1052,Jetstar,typical,900,1350
+2026-12-05,BNE-TYO one-way,2027-05-07,,679,China Southern,1,928,Jetstar,typical,435,850
+2026-12-05,BNE-KIX one-way,2027-05-07,,652,Jetstar,0,652,Jetstar,typical,470,860
+2026-12-05,TYO-BNE one-way,2027-05-17,,479,Jetstar,0,479,Jetstar,typical,395,700
+2026-12-05,KIX-BNE one-way,2027-05-17,,433,Jetstar,0,433,Jetstar,typical,420,740
+2026-12-05,BNE-TYO return,2027-05-07,2027-05-17,1106,China Southern,1,1373,Jetstar,typical,840,1300
+2026-12-05,BNE-KIX return,2027-05-07,2027-05-17,1052,Jetstar,0,1052,Jetstar,typical,900,1350
